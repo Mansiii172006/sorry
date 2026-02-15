@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="hi" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorry Mansi 💕 - ULTRA PREMIUM</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&amp;family=Poppins:wght@300;400;500;600;700;800;900&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    
+    :root {
+      --bg-color: #0f172a;
+      --card-color: #1e293b;
+      --accent-color: #ec4899;
+      --accent-light: #f472b6;
+      --text-color: #f1f5f9;
+      --text-secondary: #cbd5e1;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #0f172a 100%);
+      background-attachment: fixed;
+      overflow: hidden;
+      color: var(--text-color);
+    }
+    
+    /* Animated background */
+    .animated-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      overflow: hidden;
+    }
+    
+    .gradient-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.3;
+      mix-blend-mode: screen;
+    }
+    
+    .orb-1 {
+      width: 400px;
+      height: 400px;
+      background: linear-gradient(135deg, #ec4899, #f472b6);
+      animation: float 20s ease-in-out infinite;
+      top: -100px;
+      left: -100px;
+    }
+    
+    .orb-2 {
+      width: 300px;
+      height: 300px;
+      background: linear-gradient(135deg, #a78bfa, #c084fc);
+      animation: float 25s ease-in-out infinite reverse;
+      bottom: -50px;
+      right: -50px;
+      animation-delay: 5s;
+    }
+    
+    .orb-3 {
+      width: 350px;
+      height: 350px;
+      background: linear-gradient(135deg, #06b6d4, #22d3ee);
+      animation: float 22s ease-in-out infinite;
+      top: 50%;
+      right: -100px;
+      animation-delay: 10s;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0); }
+      25% { transform: translate(100px, 100px); }
+      50% { transform: translate(-50px, -100px); }
+      75% { transform: translate(100px, -50px); }
+    }
+    
+    /* Particles */
+    .particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 0;
+    }
+    
+    @keyframes particle-float {
+      0% {
+        transform: translate(0, 0) scale(1) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      90% {
+        opacity: 1;
+      }
+      100% {
+        transform: translate(var(--tx), var(--ty)) scale(0) rotate(360deg);
+        opacity: 0;
+      }
+    }
+    
+    .particle {
+      animation: particle-float 6s ease-out forwards;
+    }
+    
+    /* Main content */
+    .content-wrapper {
+      position: relative;
+      z-index: 10;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow-y: auto;
+      padding: 20px;
+    }
+    
+    /* Glass morphism card */
+    .glass-card {
+      background: rgba(30, 41, 59, 0.7);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 30px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      transition: all 0.5s ease;
+    }
+    
+    .glass-card:hover {
+      background: rgba(30, 41, 59, 0.85);
+      border-color: rgba(148, 163, 184, 0.4);
+      box-shadow: 0 8px 32px 0 rgba(236, 72, 153, 0.3);
+    }
+    
+    /* Text animations */
+    .fade-in-scale {
+      animation: fadeInScale 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+      opacity: 0;
+    }
+    
+    @keyframes fadeInScale {
+      from {
+        opacity: 0;
+        transform: scale(0.5) rotateX(-20deg);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) rotateX(0);
+      }
+    }
+    
+    .slide-in-left {
+      animation: slideInLeft 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+      opacity: 0;
+    }
+    
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-100px) rotateY(20deg);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0) rotateY(0);
+      }
+    }
+    
+    .bounce-in {
+      animation: bounceIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+      opacity: 0;
+    }
+    
+    @keyframes bounceIn {
+      0% {
+        opacity: 0;
+        transform: scale(0) translateY(50px) rotateZ(-180deg);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.1) rotateZ(10deg);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0) rotateZ(0deg);
+      }
+    }
+    
+    /* Floating animation */
+    .floating {
+      animation: floating 3s ease-in-out infinite;
+    }
+    
+    @keyframes floating {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-30px); }
+    }
+    
+    .floating-delay-1 { animation-delay: 0s; }
+    .floating-delay-2 { animation-delay: 0.3s; }
+    .floating-delay-3 { animation-delay: 0.6s; }
+    .floating-delay-4 { animation-delay: 0.9s; }
+    .floating-delay-5 { animation-delay: 1.2s; }
+    
+    /* Emoji animations */
+    .emoji-rotate {
+      animation: emojiRotate 2s ease-in-out infinite;
+      display: inline-block;
+    }
+    
+    @keyframes emojiRotate {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      50% { transform: rotate(360deg) scale(1.2); }
+    }
+    
+    .emoji-pulse {
+      animation: emojiPulse 1.5s ease-in-out infinite;
+      display: inline-block;
+    }
+    
+    @keyframes emojiPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+    }
+    
+    .emoji-wiggle {
+      animation: emojiWiggle 0.5s ease-in-out infinite;
+      display: inline-block;
+    }
+    
+    @keyframes emojiWiggle {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-8deg); }
+      75% { transform: rotate(8deg); }
+    }
+    
+    /* Text gradient */
+    .gradient-text {
+      background: linear-gradient(135deg, #ec4899, #f472b6, #a78bfa, #ec4899);
+      background-size: 300% 300%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: gradientShift 5s ease infinite;
+    }
+    
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    
+    /* Glow effect */
+    .glow {
+      animation: glow 2s ease-in-out infinite;
+    }
+    
+    @keyframes glow {
+      0%, 100% {
+        text-shadow: 0 0 10px rgba(236, 72, 153, 0.3), 0 0 20px rgba(236, 72, 153, 0.1);
+      }
+      50% {
+        text-shadow: 0 0 20px rgba(236, 72, 153, 0.6), 0 0 40px rgba(236, 72, 153, 0.3);
+      }
+    }
+    
+    /* Button animations */
+    .premium-btn {
+      position: relative;
+      background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%);
+      border: none;
+      border-radius: 50px;
+      padding: 16px 40px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: white;
+      cursor: pointer;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 30px rgba(236, 72, 153, 0.3);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    .premium-btn::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transform: rotate(45deg);
+      animation: shimmer 3s infinite;
+    }
+    
+    .premium-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    }
+    
+    @keyframes shimmer {
+      0% { transform: translateX(-100%) rotate(45deg); }
+      100% { transform: translateX(100%) rotate(45deg); }
+    }
+    
+    .premium-btn:hover {
+      transform: translateY(-3px) scale(1.05);
+      box-shadow: 0 20px 40px rgba(236, 72, 153, 0.5);
+    }
+    
+    .premium-btn:active {
+      transform: translateY(-1px);
+    }
+    
+    /* Running away button */
+    .runaway-btn {
+      position: fixed;
+      padding: 14px 28px;
+      border-radius: 50px;
+      border: 3px solid #ec4899;
+      background: rgba(236, 72, 153, 0.1);
+      color: #ec4899;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      z-index: 50;
+      box-shadow: 0 5px 20px rgba(236, 72, 153, 0.2);
+      overflow: hidden;
+      backdrop-filter: blur(10px);
+    }
+    
+    .runaway-btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+      animation: shimmer-fast 2s infinite;
+    }
+    
+    @keyframes shimmer-fast {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+    
+    .runaway-btn:hover {
+      background: rgba(236, 72, 153, 0.2);
+      border-color: #f472b6;
+      box-shadow: 0 8px 25px rgba(236, 72, 153, 0.4);
+      transform: scale(1.1);
+    }
+    
+    .runaway-btn .hover-text {
+      position: absolute;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+    }
+    
+    .runaway-btn .default-text {
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+    
+    .runaway-btn:hover .default-text {
+      opacity: 0;
+    }
+    
+    .runaway-btn:hover .hover-text {
+      opacity: 1;
+    }
+    
+    /* Message card animation */
+    .message-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    
+    .message-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+      animation: shimmer-card 3s infinite;
+    }
+    
+    @keyframes shimmer-card {
+      0% { left: -100%; }
+      100% { left: 100%; }
+    }
+    
+    /* Line animation */
+    .animated-line {
+      height: 3px;
+      background: linear-gradient(90deg, transparent, #ec4899, transparent);
+      animation: lineGrow 2s ease-in-out infinite;
+      border-radius: 2px;
+    }
+    
+    @keyframes lineGrow {
+      0%, 100% { width: 0; opacity: 0; }
+      50% { width: 100%; opacity: 1; }
+    }
+    
+    /* Glitch effect */
+    @keyframes glitch {
+      0% { transform: translate(0); }
+      20% { transform: translate(-2px, 2px); }
+      40% { transform: translate(-2px, -2px); }
+      60% { transform: translate(2px, 2px); }
+      80% { transform: translate(2px, -2px); }
+      100% { transform: translate(0); }
+    }
+    
+    .glitch-text {
+      animation: glitch 0.3s infinite;
+    }
+    
+    /* Rainbow text */
+    @keyframes rainbow {
+      0% { color: #ff6b6b; }
+      20% { color: #feca57; }
+      40% { color: #48dbfb; }
+      60% { color: #ff9ff3; }
+      80% { color: #54a0ff; }
+      100% { color: #ff6b6b; }
+    }
+    
+    .rainbow-text {
+      animation: rainbow 3s linear infinite;
+    }
+    
+    /* Delay classes */
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+    .delay-400 { animation-delay: 0.4s; }
+    .delay-500 { animation-delay: 0.5s; }
+    .delay-600 { animation-delay: 0.6s; }
+    .delay-700 { animation-delay: 0.7s; }
+    .delay-800 { animation-delay: 0.8s; }
+    .delay-900 { animation-delay: 0.9s; }
+    .delay-1000 { animation-delay: 1s; }
+    
+    /* Success screen */
+    .success-screen {
+      display: none;
+    }
+    
+    .success-screen.active {
+      display: flex;
+    }
+    
+    /* Hidden screen */
+    .hidden-screen {
+      display: none;
+    }
+    
+    .hidden-screen.active {
+      display: flex;
+    }
+    
+    /* Scroll container */
+    .scroll-container {
+      max-height: 100%;
+      overflow-y: auto;
+      scroll-behavior: smooth;
+    }
+    
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    
+    ::-webkit-scrollbar-track {
+      background: rgba(148, 163, 184, 0.1);
+      border-radius: 10px;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(135deg, #ec4899, #f472b6);
+      border-radius: 10px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+      background: linear-gradient(135deg, #f472b6, #ec4899);
+    }
+    
+    /* Confetti enhanced */
+    .confetti-piece {
+      position: fixed;
+      pointer-events: none;
+      z-index: 1000;
+      font-size: 30px;
+    }
+    
+    /* Lightning effect */
+    .lightning {
+      position: fixed;
+      pointer-events: none;
+      z-index: 5;
+    }
+    
+    @keyframes lightning-strike {
+      0%, 10%, 15%, 100% {
+        opacity: 0;
+      }
+      5%, 12% {
+        opacity: 1;
+      }
+    }
+    
+    .lightning-bolt {
+      animation: lightning-strike 0.5s infinite;
+    }
+    
+    /* Floating text */
+    @keyframes float-up-text {
+      0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-100px) scale(0.5);
+      }
+    }
+    
+    .float-up-text {
+      position: fixed;
+      font-weight: bold;
+      pointer-events: none;
+      animation: float-up-text 2s ease-out forwards;
+      z-index: 100;
+    }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full"><!-- Animated Background -->
+  <div class="animated-bg">
+   <div class="gradient-orb orb-1"></div>
+   <div class="gradient-orb orb-2"></div>
+   <div class="gradient-orb orb-3"></div>
+  </div><!-- Particles Container -->
+  <div id="particles-container"></div><!-- Runaway No Button --> <button id="runaway-btn" class="runaway-btn"> <span class="default-text">No Way!</span> <span class="hover-text">PLS MANSI! 🥺</span> </button> <!-- Main Content -->
+  <div class="content-wrapper scroll-container"><!-- Sorry Screen -->
+   <div id="sorry-screen" class="w-full max-w-2xl mx-auto"><!-- Top animated line -->
+    <div class="animated-line mb-12" style="height: 2px;"></div><!-- Character section -->
+    <div class="text-center mb-8">
+     <div class="text-9xl emoji-pulse floating floating-delay-1 mb-4">
+      😭
+     </div>
+     <div class="flex justify-center gap-6 mb-8 text-5xl">
+      <div class="emoji-wiggle floating floating-delay-2">
+       💔
+      </div>
+      <div class="emoji-pulse floating floating-delay-3">
+       🙏
+      </div>
+      <div class="emoji-wiggle floating floating-delay-4">
+       💔
+      </div>
+     </div>
+    </div><!-- Title -->
+    <h1 id="main-title" class="text-6xl md:text-7xl font-bold text-center mb-4 fade-in-scale delay-100"><span class="gradient-text">I'm REALLY Sorry Mansi</span></h1><!-- Subtitle -->
+    <p id="subtitle" class="text-2xl md:text-3xl text-center mb-12 fade-in-scale delay-200 text-slate-300">Please forgive me bacha 🥺💔</p><!-- Main message card -->
+    <div class="glass-card p-8 md:p-12 mb-12 fade-in-scale delay-300 relative">
+     <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2"><span class="text-5xl emoji-pulse">💕</span>
+     </div>
+     <div class="space-y-6 pt-4 text-lg leading-relaxed">
+      <p class="fade-in-scale delay-400"><span class="text-3xl emoji-wiggle">💕</span> <strong>Mansu,</strong> <span class="glow rainbow-text">I'M SO SORRY!</span> Mujhe pata hai maine tumhe hurt kiya aur aap pareshan ho gayi...</p>
+      <p class="fade-in-scale delay-500"><span class="text-3xl emoji-pulse">🤗</span> Maine kal promise kiya tha na ki tumhara zyada dhyan rakhunga aur tumhe hurt nahi karunga. Aap ko sach mein hurt hona nahi chahiye... me itna bewakoof hun!</p>
+      <div class="animated-line my-6"></div>
+      <p class="fade-in-scale delay-600"><span class="text-3xl emoji-rotate">✨</span> Aaj jab suna ki tum <span class="gradient-text font-bold">8:30 PE UTHKE MANDIR GAYI THI</span> - <span class="glow">I WAS BEYOND HAPPY!</span></p>
+      <p class="fade-in-scale delay-700"><span class="text-3xl emoji-pulse">📸</span> Maine turant screenshot le liya! Fast rakha, mandir gayi - tune khud ko itna change kiya hai! Me so proud hoon!</p>
+      <p class="fade-in-scale delay-800"><span class="text-3xl emoji-rotate">💖</span> Express nahi karta lekin <span class="gradient-text font-bold">bahut ZYADA khush tha sach mein!</span> Tumhare bina me nahi reh skta!</p>
+      <div class="animated-line my-6"></div>
+      <p class="fade-in-scale delay-900 text-center"><span class="text-4xl emoji-pulse">🥰</span></p>
+      <p class="fade-in-scale delay-1000 text-center text-2xl font-bold"><span class="gradient-text">Pleaseeee maan jao na! Tumhe hurt nahi chahunga KABHI! 🙏💕</span></p>
+     </div>
+    </div><!-- Floating emojis row -->
+    <div class="flex justify-center gap-8 mb-12 fade-in-scale delay-500 flex-wrap"><span class="text-6xl emoji-wiggle">🐱</span> <span class="text-6xl emoji-pulse">💖</span> <span class="text-6xl emoji-wiggle">🐰</span> <span class="text-6xl emoji-pulse">💕</span> <span class="text-6xl emoji-wiggle">🦋</span>
+    </div><!-- Buttons -->
+    <div class="flex flex-col md:flex-row gap-6 mb-8 fade-in-scale delay-600 justify-center"><button id="forgive-btn" class="premium-btn slide-in-left"> ✨ YES! Maaf Kiya! 💕 </button>
+    </div><!-- Bottom animated line -->
+    <div class="animated-line" style="height: 2px;"></div>
+   </div><!-- Success Screen -->
+   <div id="success-screen" class="success-screen w-full max-w-2xl mx-auto flex-col items-center justify-center text-center">
+    <div class="mb-8">
+     <div class="text-9xl emoji-pulse mb-6">
+      🎉
+     </div>
+     <div class="flex justify-center gap-6 text-6xl mb-8 flex-wrap"><span class="emoji-rotate">✨</span> <span class="emoji-pulse">💖</span> <span class="emoji-wiggle">🎊</span> <span class="emoji-pulse">💕</span> <span class="emoji-rotate">✨</span>
+     </div>
+    </div>
+    <h2 class="text-7xl md:text-8xl font-bold mb-6 fade-in-scale"><span class="gradient-text">Thank You Mansu!</span></h2>
+    <p class="text-3xl mb-8 glow">You mean the WORLD to me! 💕</p>
+    <div class="glass-card p-8 md:p-12 mb-8 max-w-xl">
+     <p class="text-xl mb-6 leading-relaxed"><span class="text-4xl emoji-pulse">🥰</span> I promise tumhe kabhi hurt nahi karunga!</p>
+     <p class="text-xl mb-6 leading-relaxed"><span class="text-4xl emoji-wiggle">💪</span> Aap ka hamesha khayal rakhunga!</p>
+     <p class="text-2xl font-bold gradient-text">You're my BEST FRIEND FOREVER! 💕❤️</p>
+    </div>
+    <div class="flex justify-center gap-4 text-7xl mb-8 flex-wrap"><span class="emoji-pulse floating floating-delay-1">💖</span> <span class="emoji-pulse floating floating-delay-2">💕</span> <span class="emoji-pulse floating floating-delay-3">💗</span> <span class="emoji-pulse floating floating-delay-4">💝</span> <span class="emoji-pulse floating floating-delay-5">💖</span>
+    </div><button id="reset-btn" class="premium-btn bounce-in delay-500"> Back to Start 🔄 </button>
+   </div>
+  </div>
+  <script>
+    // Configuration
+    const defaultConfig = {
+      main_title: "I'm REALLY Sorry Mansi 💔",
+      subtitle: "Please forgive me bacha... 🥺💔",
+      bg_color: "#0f172a",
+      card_color: "#1e293b",
+      accent_color: "#ec4899",
+      accent_light: "#f472b6"
+    };
+    
+    let config = { ...defaultConfig };
+    let mouseX = 0;
+    let mouseY = 0;
+    
+    // Track mouse position
+    document.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+    });
+    
+    // Particle system
+    class ParticleSystem {
+      constructor(container) {
+        this.container = container;
+        this.particles = [];
+      }
+      
+      createParticle(x, y, emoji = '💕') {
+        const particle = document.createElement('div');
+        particle.className = 'particle confetti-piece';
+        particle.textContent = emoji;
+        particle.style.left = x + 'px';
+        particle.style.top = y + 'px';
+        
+        const tx = (Math.random() - 0.5) * 400;
+        const ty = Math.random() * -400;
+        
+        particle.style.setProperty('--tx', tx + 'px');
+        particle.style.setProperty('--ty', ty + 'px');
+        
+        this.container.appendChild(particle);
+        
+        setTimeout(() => particle.remove(), 6000);
+      }
+      
+      burst(x, y, count = 30, emojis = ['💕', '💖', '💗', '🎉', '✨', '💝']) {
+        for (let i = 0; i < count; i++) {
+          setTimeout(() => {
+            const emoji = emojis[Math.floor(Math.random() * emojis.length)];
+            this.createParticle(x, y, emoji);
+          }, i * 30);
+        }
+      }
+    }
+    
+    const particleSystem = new ParticleSystem(document.getElementById('particles-container'));
+    
+    // Runaway button logic
+    const runawaBtn = document.getElementById('runaway-btn');
+    const minDistance = 100;
+    
+    document.addEventListener('mousemove', () => {
+      const btnRect = runawaBtn.getBoundingClientRect();
+      const btnCenterX = btnRect.left + btnRect.width / 2;
+      const btnCenterY = btnRect.top + btnRect.height / 2;
+      
+      const distX = mouseX - btnCenterX;
+      const distY = mouseY - btnCenterY;
+      const distance = Math.sqrt(distX * distX + distY * distY);
+      
+      if (distance < minDistance) {
+        // Calculate escape direction
+        const angle = Math.atan2(distY, distX);
+        const escapeX = btnCenterX - Math.cos(angle) * (minDistance + 50);
+        const escapeY = btnCenterY - Math.sin(angle) * (minDistance + 50);
+        
+        // Keep button within viewport
+        const newX = Math.max(50, Math.min(window.innerWidth - 150, escapeX));
+        const newY = Math.max(50, Math.min(window.innerHeight - 50, escapeY));
+        
+        runawaBtn.style.left = newX + 'px';
+        runawaBtn.style.top = newY + 'px';
+        
+        // Spin and scale
+        runawaBtn.style.transform = 'scale(1.15) rotate(' + (distance * 2) + 'deg)';
+        
+        // Create escape particles
+        if (Math.random() > 0.7) {
+          particleSystem.createParticle(newX, newY, ['😭', '😢', '🚀', '💨'][Math.floor(Math.random() * 4)]);
+        }
+      }
+    });
+    
+    // Screen management
+    function showSuccess() {
+      document.getElementById('sorry-screen').style.display = 'none';
+      const successScreen = document.getElementById('success-screen');
+      successScreen.classList.add('active');
+      
+      // Massive confetti burst
+      particleSystem.burst(window.innerWidth / 2, window.innerHeight / 2, 150);
+      
+      // Additional particle bursts
+      for (let i = 0; i < 100; i++) {
+        setTimeout(() => {
+          particleSystem.burst(
+            Math.random() * window.innerWidth,
+            Math.random() * window.innerHeight,
+            15,
+            ['💕', '💖', '🎉', '✨', '🎊', '💝', '🌈', '⭐']
+          );
+        }, i * 50);
+      }
+      
+      // Hide runaway button
+      runawaBtn.style.display = 'none';
+      
+      // Float up text animation
+      const messages = ['YOU MADE ME SO HAPPY! 🎉', 'I LOVE YOU MANSU! 💕', 'BEST FRIEND FOREVER! 💖', 'THANK YOU! 🥰'];
+      messages.forEach((msg, idx) => {
+        setTimeout(() => {
+          const textEl = document.createElement('div');
+          textEl.className = 'float-up-text';
+          textEl.textContent = msg;
+          textEl.style.left = Math.random() * window.innerWidth + 'px';
+          textEl.style.top = window.innerHeight - 100 + 'px';
+          textEl.style.color = '#ec4899';
+          textEl.style.fontSize = '1.5rem';
+          document.body.appendChild(textEl);
+          setTimeout(() => textEl.remove(), 2000);
+        }, idx * 400);
+      });
+    }
+    
+    function resetScreen() {
+      document.getElementById('success-screen').classList.remove('active');
+      document.getElementById('sorry-screen').style.display = 'block';
+      runawaBtn.style.display = 'block';
+      runawaBtn.style.left = '20px';
+      runawaBtn.style.top = '20px';
+    }
+    
+    // Event listeners
+    document.getElementById('forgive-btn').addEventListener('click', showSuccess);
+    document.getElementById('reset-btn').addEventListener('click', resetScreen);
+    
+    // Apply configuration
+    function applyConfig(cfg) {
+      document.getElementById('main-title').innerHTML = cfg.main_title || defaultConfig.main_title;
+      document.getElementById('subtitle').innerHTML = (cfg.subtitle || defaultConfig.subtitle);
+      
+      document.documentElement.style.setProperty('--bg-color', cfg.bg_color || defaultConfig.bg_color);
+      document.documentElement.style.setProperty('--card-color', cfg.card_color || defaultConfig.card_color);
+      document.documentElement.style.setProperty('--accent-color', cfg.accent_color || defaultConfig.accent_color);
+      document.documentElement.style.setProperty('--accent-light', cfg.accent_light || defaultConfig.accent_light);
+    }
+    
+    // Element SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (newConfig) => {
+          config = { ...defaultConfig, ...newConfig };
+          applyConfig(config);
+        },
+        mapToCapabilities: (cfg) => ({
+          recolorables: [
+            {
+              get: () => cfg.bg_color || defaultConfig.bg_color,
+              set: (value) => {
+                cfg.bg_color = value;
+                window.elementSdk.setConfig({ bg_color: value });
+              }
+            },
+            {
+              get: () => cfg.card_color || defaultConfig.card_color,
+              set: (value) => {
+                cfg.card_color = value;
+                window.elementSdk.setConfig({ card_color: value });
+              }
+            },
+            {
+              get: () => cfg.accent_color || defaultConfig.accent_color,
+              set: (value) => {
+                cfg.accent_color = value;
+                window.elementSdk.setConfig({ accent_color: value });
+              }
+            },
+            {
+              get: () => cfg.accent_light || defaultConfig.accent_light,
+              set: (value) => {
+                cfg.accent_light = value;
+                window.elementSdk.setConfig({ accent_light: value });
+              }
+            }
+          ],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (cfg) => new Map([
+          ["main_title", cfg.main_title || defaultConfig.main_title],
+          ["subtitle", cfg.subtitle || defaultConfig.subtitle]
+        ])
+      });
+    }
+    
+    applyConfig(config);
+    
+    // Add initial ambient particles
+    setInterval(() => {
+      if (Math.random() > 0.6) {
+        particleSystem.createParticle(
+          Math.random() * window.innerWidth,
+          Math.random() * window.innerHeight,
+          ['💕', '✨', '💖', '⭐'][Math.floor(Math.random() * 4)]
+        );
+      }
+    }, 800);
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ce4dc91017a4700',t:'MTc3MTE1OTA5OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
